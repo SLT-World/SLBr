@@ -2886,7 +2886,6 @@ Inner Exception: {7}";
             AllowListSave = new Saving("AllowList.bin", UserApplicationDataPath);
             AdBlockSave = new Saving("AdBlock.bin", UserApplicationDataPath);
 
-            HttpClientFactory.IsHappyEyeballsEnabled = bool.Parse(GlobalSave.Get("HappyEyeballs", true.ToString()));
             if (!GlobalSave.Has("SyncGitHub"))
                 GlobalSave.Set("SyncGitHub", "");
             if (!GlobalSave.Has("SyncGist"))
@@ -3226,7 +3225,6 @@ Inner Exception: {7}";
             int PerformanceMode = GlobalSave.GetInt("Performance");
             LiteMode = PerformanceMode == 0;
             HighPerformanceMode = PerformanceMode == 2;
-            //HappyEyeballs.ConnectionAttemptDelay = HighPerformanceMode ? 200 : 250;
 
             if (!GlobalSave.Has("JIT"))
                 GlobalSave.Set("JIT", true);
