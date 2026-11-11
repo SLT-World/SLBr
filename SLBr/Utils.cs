@@ -14,7 +14,6 @@ using System.Globalization;
 using System.IO;
 using System.Net;
 using System.Net.Http;
-using System.Net.Http.Json;
 using System.Runtime.InteropServices;
 using System.Security.Cryptography;
 using System.Text;
@@ -622,8 +621,8 @@ namespace SLBr
         [GeneratedRegex(@"^translate\s+(?<Phrase>.+?)\s+to\s+(?<Lang>.+)", RegexOptions.IgnoreCase)]
         public static partial Regex TranslateRegex();
 
-        public static Brush GetContrastBrush(MColor BackgroundColor) =>
-            (0.299 * BackgroundColor.R + 0.587 * BackgroundColor.G + 0.114 * BackgroundColor.B) / 255 > 0.6 ? Brushes.Black : Brushes.White;
+        public static System.Windows.Media.Brush GetContrastBrush(MColor BackgroundColor) =>
+            (0.299 * BackgroundColor.R + 0.587 * BackgroundColor.G + 0.114 * BackgroundColor.B) / 255 > 0.6 ? System.Windows.Media.Brushes.Black : System.Windows.Media.Brushes.White;
         public static void OpenFileExplorer(string Url) =>
             Process.Start(new ProcessStartInfo { Arguments = $"/select, \"{Url}\"", FileName = "explorer.exe" });
 
