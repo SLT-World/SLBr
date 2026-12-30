@@ -41,7 +41,7 @@ To install SLBr, follow these steps:
 1. Download the [latest release](https://github.com/SLT-World/SLBr/releases/latest).
 2. Ensure the following requirements are met:
     - [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170): [Direct Download x64](https://aka.ms/vs/17/release/vc_redist.x64.exe)
-    - [.NET 9.0](https://dotnet.microsoft.com/en-us/download/dotnet/9.0): An automated prompt to the .NET download page will be shown if .NET 9.0 is not detected upon launch.
+    - [.NET 11.0](https://dotnet.microsoft.com/en-us/download/dotnet/11.0): An automated prompt to the .NET download page will be shown if .NET 11.0 is not detected upon launch.
     - Windows 10 & above.
 
 ## Thanks
